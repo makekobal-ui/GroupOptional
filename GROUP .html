@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIRANDILLA GROUP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: black
+      background-color: azure;
+    }
+
+    header {
+      background: linear-gradient(rgba(27, 1, 1, 0.5), rgba(0,0,0,0.5)), url('https://www.nipino.com/uploads/images/202506/image_870x_6850dd751babf.jpg');
+      background-size: cover;
+      background-position: center;
+      color: rgb(243, 238, 238);
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background: rgb(211, 199, 199);
+      position: static;
+      top: 0;
+      z-index: 500;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: space-around;
+      gap: 20px;
+    }
+
+    nav a {
+      color: black
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #eee9e2;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      text-align: center;
+      font-size: 1.1rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      margin-bottom: 10px;
+      font-family: 'Playfair Display', serif;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 10px 10px rgba(0,0,0,0.15);
+    }
+
+    .contact {
+      background-color: white;
+      border-radius: 1px;
+      padding: 10px;
+      text-align: center;
+    }
+
+    .contact p {
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    footer {
+      background: #0e0e01;
+      color: white;
+      text-align: center;
+      padding: 10px 15px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Home Heritage Philippines</h1>
+    <p>Preserving Traditional Filipino Homes and Culture</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#houses">Heritage Houses</a></li>
+      <li><a href="#culture">Culture</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about" class="about">
+    <h2>About Our Mission</h2>
+    <p>
+      Home Heritage Philippines is dedicated to celebrating and preserving
+      traditional Filipino houses such as the Bahay Kubo, Bahay na Bato,
+      and ancestral homes across the country. We aim to educate future
+      generations about Filipino architecture, history, and identity.
+    </p>
+  </section>
+
+  <section id="houses">
+    <h2>Traditional Filipino Homes</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkPeknH_pNY64ANa388le974hluSM3sbbS5g&s" alt="Bahay Kubo">
+        <div class="card-content">
+          <h3>Bahay Kubo</h3>
+          <p>
+            A traditional nipa hut made of bamboo and nipa leaves,
+            symbolizing simplicity, sustainability, and community life.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://lifestyle.inquirer.net/files/2014/07/t0728toti_2.jpg" alt="Bahay na Bato">
+        <div class="card-content">
+          <h3>Bahay na Bato</h3>
+          <p>
+            A Spanish-era stone house combining Filipino and European
+            designs, common in historic towns like Vigan.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://www.rappler.com/tachyon/2025/06/HERITAGE-2-The-preserved-Bahay-San-Pablo-after-translocation-Photo-courtesy-of-Mike-Asinas-.jpg" alt="Ancestral House">
+        <div class="card-content">
+          <h3>Ancestral Houses</h3>
+          <p>
+            Well-preserved family homes that showcase Filipino heritage,
+            craftsmanship, and generational history.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="culture">
+    <h2>Filipino Cultural Traditions</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="https://i.pinimg.com/originals/88/1d/2e/881d2e959f0228d3b665f08234e4dfa5.jpg" alt="Family Gathering">
+        <div class="card-content">
+          <h3>Bayanihan</h3>
+          <p>
+            Bayanihan is a foundational Filipino cultural value embodying communal unity, cooperation, and selfless helping, derived from the word bayan (nation, town, or community). Traditionally depicted by neighbors lifting and moving a bahay kubo (nipa hut), it signifies collective effort to achieve a common goal without expecting anything in return.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkpSLkgprvoXLaIYdr1UdIPqttaaRmWnnjvA&s" alt="Fiesta Celebration">
+        <div class="card-content">
+          <h3>Fiesta</h3>
+          <p>
+            The fiesta is part and parcel of Filipino culture. Through good times and bad times, the Filipino fiesta must go on. Each city and barrio has at least one local festival of its own, usually on the feast of its patron saint, so that there is always a fiesta going on somewhere in the country. But the biggest and most elaborate festival of all is Christmas, a season celebrated with all the pomp and pageantry the fun-loving Filipinos can manage.
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://image.slidesharecdn.com/filipinovalues-230105084115-3dfe70b7/75/Filipino-Values-pptx-1-2048.jpg" alt="Religious Corner">
+        <div class="card-content">
+          <h3>Filipino Values</h3>
+          <p>
+            Filipino cultural values are deeply rooted in interpersonal relationships, social harmony, and familial bonds, often described as a blend of indigenous, Spanish, and American influences. Key values include strong family ties (familism), intense hospitality, bayanihan (community spirit), utang na loob (debt of gratitude), and pakikisama (social harmony). 
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="contact">
+      <p>Email: info@homeheritageph.com</p>
+      <p>Phone: +63 900 123 4567</p>
+      <p>Follow us on Facebook and Instagram</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Home Heritage Philippines | Preserving Our Past for the Future</p>
+  </footer>
+
+</body>
+</html>
